@@ -2,6 +2,6 @@
   "name": "codec-tracker-assets",
   "private": true,
   "dependencies": {
-    "lucide": "1.91.0"
+    "lucide": "1.94.0"
   }
 }
